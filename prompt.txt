@@ -1,0 +1,4 @@
+Build a fresh deterministic paper-trading bot for the make.fun Solana 1H Bar
+Paper Sprint (Dec 25 Wave 2) bounty: read the kit RULES, verify it is free
+and open, write original code, test with the kit's local grader, and commit
+locally with README badges, prompt and LICENSE.
